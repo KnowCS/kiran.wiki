@@ -1,4 +1,4 @@
 Welcome to the kiran wiki!
 
 
-[KiranReddyProfile](linkedin.com/in/indrakiranreddy)
+[Kiranreddy profile](www.linkedin.com/in/indrakiranreddy)
